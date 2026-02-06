@@ -94,6 +94,7 @@ int main() {
     cout << "Strategy (b) Min Weight First: " << knapsackByWeight(items, capacity) << endl;
     cout << "Strategy (c) Ratio (OPTIMAL): " << knapsackByRatio(items, capacity) << endl;
     cout <<endl;
-    
+    cout <<endl;
+
     return 0;    
 }

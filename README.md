@@ -47,7 +47,7 @@ git push -u origin main
 3. Save your files - they auto-push to GitHub!
 4. Stop with `Ctrl+C`
 
-## ⚙️ Configuration
+##  Configuration
 
 Edit these in `autocommit.py`:
 
@@ -56,7 +56,7 @@ self.debounce_seconds = 3  # Delay before pushing
 ignore = ['.git', '__pycache__', 'venv']  # Files to ignore
 ```
 
-## 🔧 Troubleshooting
+##  Troubleshooting
 
 **Authentication issues?** Use SSH:
 ```bash
